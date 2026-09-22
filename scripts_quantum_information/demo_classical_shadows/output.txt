@@ -1,0 +1,387 @@
+  N_shadows (pauli):  40%|████████████                  |  ETA: 0:00:03[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:03[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:01:25[K
+======================================================================
+  CLASSICAL SHADOWS DEMO
+======================================================================
+
+  [bitwise | pauli | W, N=2] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=1.000, ⟨Y₁Y₂⟩=1.000, ⟨Z₁Z₂⟩=-1.000
+    N_s=    100 | t_reconstruction=00:00:00.295 (0.295s) | HS=0.4387 | ⟨Z⟩=-0.12±0.17
+    -> Saved: rho_comparison_pauli_bitwise_W_N02_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.004 (0.005s) | HS=0.1962 | ⟨Z⟩=-0.05±0.05
+    -> Saved: rho_comparison_pauli_bitwise_W_N02_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.009 (0.010s) | HS=0.0358 | ⟨Z⟩=0.03±0.02
+    -> Saved: rho_comparison_pauli_bitwise_W_N02_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.062 (0.062s) | HS=0.0111 | ⟨Z⟩=0.00±0.01
+    -> Saved: rho_comparison_pauli_bitwise_W_N02_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:00.196 (0.197s) | HS=0.0050 | ⟨Z⟩=-0.00±0.00
+    -> Saved: rho_comparison_pauli_bitwise_W_N02_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_W_N2.png
+DRIVER done pauli w N=2 in 129.8 s
+  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:00[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:01[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:01:16[K
+
+  [bitwise | pauli | W, N=3] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.333, Purity=1.0000
+            ⟨X₁X₂⟩=0.667, ⟨Y₁Y₂⟩=0.667, ⟨Z₁Z₂⟩=-0.333
+    N_s=    100 | t_reconstruction=00:00:00.001 (0.001s) | HS=1.1193 | ⟨Z⟩=0.30±0.16
+    -> Saved: rho_comparison_pauli_bitwise_W_N03_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.004 (0.004s) | HS=0.3742 | ⟨Z⟩=0.34±0.05
+    -> Saved: rho_comparison_pauli_bitwise_W_N03_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.021 (0.021s) | HS=0.0954 | ⟨Z⟩=0.33±0.02
+    -> Saved: rho_comparison_pauli_bitwise_W_N03_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.187 (0.187s) | HS=0.0369 | ⟨Z⟩=0.33±0.01
+    -> Saved: rho_comparison_pauli_bitwise_W_N03_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:03.240 (3.241s) | HS=0.0112 | ⟨Z⟩=0.34±0.00
+    -> Saved: rho_comparison_pauli_bitwise_W_N03_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_W_N3.png
+DRIVER done pauli w N=3 in 77.8 s
+  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:00[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:03[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:01:31[K
+
+  [bitwise | pauli | W, N=4] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.500, Purity=1.0000
+            ⟨X₁X₂⟩=0.500, ⟨Y₁Y₂⟩=0.500, ⟨Z₁Z₂⟩=0.000
+    N_s=    100 | t_reconstruction=00:00:00.002 (0.003s) | HS=2.6554 | ⟨Z⟩=0.45±0.20
+    -> Saved: rho_comparison_pauli_bitwise_W_N04_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.037 (0.037s) | HS=0.7960 | ⟨Z⟩=0.54±0.06
+    -> Saved: rho_comparison_pauli_bitwise_W_N04_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.150 (0.150s) | HS=0.2223 | ⟨Z⟩=0.55±0.02
+    -> Saved: rho_comparison_pauli_bitwise_W_N04_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.884 (0.885s) | HS=0.0766 | ⟨Z⟩=0.50±0.00
+    -> Saved: rho_comparison_pauli_bitwise_W_N04_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:09.254 (9.255s) | HS=0.0232 | ⟨Z⟩=0.50±0.00
+    -> Saved: rho_comparison_pauli_bitwise_W_N04_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_W_N4.png
+DRIVER done pauli w N=4 in 92.9 s
+  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:01[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:02[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:01:49[K
+
+  [bitwise | pauli | W, N=5] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.600, Purity=1.0000
+            ⟨X₁X₂⟩=0.400, ⟨Y₁Y₂⟩=0.400, ⟨Z₁Z₂⟩=0.200
+    N_s=    100 | t_reconstruction=00:00:00.007 (0.008s) | HS=5.7782 | ⟨Z⟩=0.33±0.14
+    -> Saved: rho_comparison_pauli_bitwise_W_N05_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.046 (0.047s) | HS=1.8305 | ⟨Z⟩=0.73±0.04
+    -> Saved: rho_comparison_pauli_bitwise_W_N05_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.429 (0.429s) | HS=0.5469 | ⟨Z⟩=0.61±0.02
+    -> Saved: rho_comparison_pauli_bitwise_W_N05_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:03.456 (3.457s) | HS=0.1767 | ⟨Z⟩=0.59±0.01
+    -> Saved: rho_comparison_pauli_bitwise_W_N05_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:29.207 (29.207s) | HS=0.0569 | ⟨Z⟩=0.60±0.00
+    -> Saved: rho_comparison_pauli_bitwise_W_N05_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_W_N5.png
+DRIVER done pauli w N=5 in 110.6 s
+  N_shadows (pauli):  40%|████████████                  |  ETA: 0:00:00[K  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:01[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:05[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:03:54[K
+
+  [bitwise | pauli | W, N=6] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.667, Purity=1.0000
+            ⟨X₁X₂⟩=0.333, ⟨Y₁Y₂⟩=0.333, ⟨Z₁Z₂⟩=0.333
+    N_s=    100 | t_reconstruction=00:00:00.031 (0.031s) | HS=12.3789 | ⟨Z⟩=0.42±0.15
+    -> Saved: rho_comparison_pauli_bitwise_W_N06_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.154 (0.155s) | HS=3.8701 | ⟨Z⟩=0.68±0.05
+    -> Saved: rho_comparison_pauli_bitwise_W_N06_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:01.203 (1.204s) | HS=1.2668 | ⟨Z⟩=0.65±0.01
+    -> Saved: rho_comparison_pauli_bitwise_W_N06_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:13.372 (13.373s) | HS=0.3936 | ⟨Z⟩=0.68±0.00
+    -> Saved: rho_comparison_pauli_bitwise_W_N06_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:01:56.214 (116.214s) | HS=0.1245 | ⟨Z⟩=0.67±0.00
+    -> Saved: rho_comparison_pauli_bitwise_W_N06_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_W_N6.png
+DRIVER done pauli w N=6 in 235.6 s
+  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:00[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:01[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:01:25[K
+
+  [bitwise | pauli | GHZ, N=2] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=1.000, ⟨Y₁Y₂⟩=-1.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.000 (0.000s) | HS=0.6384 | ⟨Z⟩=-0.39±0.16
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N02_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.000 (0.001s) | HS=0.1478 | ⟨Z⟩=-0.03±0.05
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N02_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.007 (0.007s) | HS=0.0413 | ⟨Z⟩=-0.02±0.01
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N02_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.028 (0.028s) | HS=0.0138 | ⟨Z⟩=-0.00±0.01
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N02_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:00.403 (0.404s) | HS=0.0077 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N02_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_GHZ_N2.png
+DRIVER done pauli ghz N=2 in 86.9 s
+  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:00[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:01[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:01:14[K
+
+  [bitwise | pauli | GHZ, N=3] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=0.000, ⟨Y₁Y₂⟩=0.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.002 (0.002s) | HS=1.1890 | ⟨Z⟩=0.09±0.17
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N03_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.006 (0.006s) | HS=0.4058 | ⟨Z⟩=0.06±0.05
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N03_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.034 (0.035s) | HS=0.0998 | ⟨Z⟩=0.01±0.02
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N03_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.110 (0.110s) | HS=0.0308 | ⟨Z⟩=-0.01±0.01
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N03_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:01.985 (1.986s) | HS=0.0099 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N03_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_GHZ_N3.png
+DRIVER done pauli ghz N=3 in 75.9 s
+  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:00[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:03[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:01:29[K
+
+  [bitwise | pauli | GHZ, N=4] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=0.000, ⟨Y₁Y₂⟩=0.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.005 (0.005s) | HS=2.6273 | ⟨Z⟩=0.03±0.16
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N04_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.019 (0.020s) | HS=0.8034 | ⟨Z⟩=-0.10±0.06
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N04_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.144 (0.145s) | HS=0.2498 | ⟨Z⟩=0.03±0.01
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N04_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.654 (0.654s) | HS=0.0832 | ⟨Z⟩=0.00±0.01
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N04_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:04.945 (4.946s) | HS=0.0211 | ⟨Z⟩=-0.00±0.00
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N04_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_GHZ_N4.png
+DRIVER done pauli ghz N=4 in 91.0 s
+  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:00[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:02[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:02:01[K
+
+  [bitwise | pauli | GHZ, N=5] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=0.000, ⟨Y₁Y₂⟩=0.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.004 (0.004s) | HS=5.7573 | ⟨Z⟩=-0.03±0.15
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N05_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.041 (0.042s) | HS=1.7909 | ⟨Z⟩=-0.05±0.05
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N05_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.403 (0.403s) | HS=0.5692 | ⟨Z⟩=-0.02±0.02
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N05_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:02.426 (2.427s) | HS=0.1781 | ⟨Z⟩=-0.00±0.01
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N05_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:25.869 (25.870s) | HS=0.0554 | ⟨Z⟩=-0.00±0.00
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N05_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_GHZ_N5.png
+DRIVER done pauli ghz N=5 in 122.5 s
+  N_shadows (pauli):  40%|████████████                  |  ETA: 0:00:00[K  N_shadows (pauli):  60%|██████████████████            |  ETA: 0:00:02[K  N_shadows (pauli):  80%|████████████████████████      |  ETA: 0:00:05[K  N_shadows (pauli): 100%|██████████████████████████████| Time: 0:03:51[K
+
+  [bitwise | pauli | GHZ, N=6] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=0.000, ⟨Y₁Y₂⟩=0.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.018 (0.019s) | HS=12.4881 | ⟨Z⟩=-0.06±0.15
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N06_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.231 (0.232s) | HS=3.9099 | ⟨Z⟩=-0.11±0.05
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N06_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:01.563 (1.563s) | HS=1.2404 | ⟨Z⟩=0.01±0.02
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N06_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:12.140 (12.141s) | HS=0.3985 | ⟨Z⟩=-0.00±0.01
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N06_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:01:42.077 (102.077s) | HS=0.1234 | ⟨Z⟩=-0.00±0.00
+    -> Saved: rho_comparison_pauli_bitwise_GHZ_N06_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_pauli_bitwise_GHZ_N6.png
+DRIVER done pauli ghz N=6 in 232.3 s
+  N_shadows (local_clifford):  40%|████████▍            |  ETA: 0:00:00[K  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:00[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:01[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:00:27[K
+
+  [bitwise | local_clifford | W, N=2] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=1.000, ⟨Y₁Y₂⟩=1.000, ⟨Z₁Z₂⟩=-1.000
+    N_s=    100 | t_reconstruction=00:00:00.204 (0.204s) | HS=0.5195 | ⟨Z⟩=0.33±0.19
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N02_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.002 (0.003s) | HS=0.1446 | ⟨Z⟩=-0.08±0.05
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N02_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.003 (0.004s) | HS=0.0382 | ⟨Z⟩=-0.03±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N02_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.029 (0.029s) | HS=0.0157 | ⟨Z⟩=0.00±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N02_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:00.393 (0.393s) | HS=0.0051 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N02_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_W_N2.png
+DRIVER done local_clifford w N=2 in 28.7 s
+  N_shadows (local_clifford):  40%|████████▍            |  ETA: 0:00:00[K  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:00[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:01[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:00:51[K
+
+  [bitwise | local_clifford | W, N=3] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.333, Purity=1.0000
+            ⟨X₁X₂⟩=0.667, ⟨Y₁Y₂⟩=0.667, ⟨Z₁Z₂⟩=-0.333
+    N_s=    100 | t_reconstruction=00:00:00.000 (0.001s) | HS=1.0529 | ⟨Z⟩=0.42±0.16
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N03_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.003 (0.003s) | HS=0.3409 | ⟨Z⟩=0.29±0.05
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N03_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.016 (0.017s) | HS=0.1152 | ⟨Z⟩=0.34±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N03_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.160 (0.161s) | HS=0.0385 | ⟨Z⟩=0.34±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N03_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:01.144 (1.145s) | HS=0.0098 | ⟨Z⟩=0.33±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N03_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_W_N3.png
+DRIVER done local_clifford w N=3 in 52.4 s
+  N_shadows (local_clifford):  40%|████████▍            |  ETA: 0:00:00[K  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:01[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:02[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:01:30[K
+
+  [bitwise | local_clifford | W, N=4] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.500, Purity=1.0000
+            ⟨X₁X₂⟩=0.500, ⟨Y₁Y₂⟩=0.500, ⟨Z₁Z₂⟩=0.000
+    N_s=    100 | t_reconstruction=00:00:00.000 (0.001s) | HS=2.6818 | ⟨Z⟩=0.45±0.16
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N04_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.007 (0.007s) | HS=0.7712 | ⟨Z⟩=0.51±0.05
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N04_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.185 (0.185s) | HS=0.2667 | ⟨Z⟩=0.51±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N04_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.879 (0.880s) | HS=0.0770 | ⟨Z⟩=0.51±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N04_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:05.714 (5.715s) | HS=0.0258 | ⟨Z⟩=0.50±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N04_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_W_N4.png
+DRIVER done local_clifford w N=4 in 91.9 s
+  N_shadows (local_clifford):  40%|████████▍            |  ETA: 0:00:01[K  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:01[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:05[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:02:45[K
+
+  [bitwise | local_clifford | W, N=5] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.600, Purity=1.0000
+            ⟨X₁X₂⟩=0.400, ⟨Y₁Y₂⟩=0.400, ⟨Z₁Z₂⟩=0.200
+    N_s=    100 | t_reconstruction=00:00:00.008 (0.008s) | HS=5.7216 | ⟨Z⟩=0.93±0.15
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N05_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.083 (0.084s) | HS=1.7635 | ⟨Z⟩=0.60±0.05
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N05_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.298 (0.299s) | HS=0.5431 | ⟨Z⟩=0.62±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N05_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:02.854 (2.855s) | HS=0.1883 | ⟨Z⟩=0.61±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N05_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:23.775 (23.775s) | HS=0.0533 | ⟨Z⟩=0.60±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N05_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_W_N5.png
+DRIVER done local_clifford w N=5 in 165.7 s
+  N_shadows (local_clifford):  40%|████████▍            |  ETA: 0:00:12[K  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:44[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:03:25[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 1:15:22[K
+
+  [bitwise | local_clifford | W, N=6] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.667, Purity=1.0000
+            ⟨X₁X₂⟩=0.333, ⟨Y₁Y₂⟩=0.333, ⟨Z₁Z₂⟩=0.333
+    N_s=    100 | t_reconstruction=00:00:00.022 (0.023s) | HS=12.5444 | ⟨Z⟩=0.60±0.18
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N06_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.155 (0.155s) | HS=4.0934 | ⟨Z⟩=0.65±0.05
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N06_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:01.447 (1.447s) | HS=1.2625 | ⟨Z⟩=0.67±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N06_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:17.268 (17.269s) | HS=0.3979 | ⟨Z⟩=0.66±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N06_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:53.201 (53.201s) | HS=0.1249 | ⟨Z⟩=0.67±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_W_N06_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_W_N6.png
+DRIVER done local_clifford w N=6 in 4522.8 s
+  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:00[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:00[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:00:16[K
+
+  [bitwise | local_clifford | GHZ, N=2] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=1.000, ⟨Y₁Y₂⟩=-1.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.000 (0.000s) | HS=0.4538 | ⟨Z⟩=-0.06±0.16
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N02_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.000 (0.000s) | HS=0.1813 | ⟨Z⟩=0.11±0.06
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N02_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.002 (0.003s) | HS=0.0533 | ⟨Z⟩=0.01±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N02_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.021 (0.022s) | HS=0.0130 | ⟨Z⟩=0.00±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N02_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:00.128 (0.128s) | HS=0.0042 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N02_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_GHZ_N2.png
+DRIVER done local_clifford ghz N=2 in 17.2 s
+  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:00[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:01[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:00:25[K
+
+  [bitwise | local_clifford | GHZ, N=3] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=0.000, ⟨Y₁Y₂⟩=0.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.000 (0.001s) | HS=1.1167 | ⟨Z⟩=-0.15±0.16
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N03_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.001 (0.002s) | HS=0.3047 | ⟨Z⟩=0.08±0.05
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N03_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.014 (0.015s) | HS=0.0958 | ⟨Z⟩=0.00±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N03_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.117 (0.117s) | HS=0.0320 | ⟨Z⟩=-0.01±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N03_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:00.971 (0.972s) | HS=0.0121 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N03_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_GHZ_N3.png
+DRIVER done local_clifford ghz N=3 in 26.2 s
+  N_shadows (local_clifford):  40%|████████▍            |  ETA: 0:00:00[K  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:00[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:01[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:00:46[K
+
+  [bitwise | local_clifford | GHZ, N=4] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=0.000, ⟨Y₁Y₂⟩=0.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.003 (0.004s) | HS=2.7376 | ⟨Z⟩=0.06±0.19
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N04_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.003 (0.004s) | HS=0.7537 | ⟨Z⟩=-0.08±0.06
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N04_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.060 (0.061s) | HS=0.2574 | ⟨Z⟩=0.01±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N04_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:00.701 (0.701s) | HS=0.0818 | ⟨Z⟩=-0.00±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N04_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:02.780 (2.780s) | HS=0.0239 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N04_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_GHZ_N4.png
+DRIVER done local_clifford ghz N=4 in 46.6 s
+  N_shadows (local_clifford):  40%|████████▍            |  ETA: 0:00:00[K  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:01[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:02[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:01:44[K
+
+  [bitwise | local_clifford | GHZ, N=5] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=0.000, ⟨Y₁Y₂⟩=0.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.003 (0.003s) | HS=5.7970 | ⟨Z⟩=-0.09±0.16
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N05_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.019 (0.019s) | HS=1.8335 | ⟨Z⟩=0.01±0.06
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N05_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:00.146 (0.147s) | HS=0.5726 | ⟨Z⟩=-0.01±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N05_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:01.382 (1.383s) | HS=0.1721 | ⟨Z⟩=-0.00±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N05_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:00:14.786 (14.786s) | HS=0.0562 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N05_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_GHZ_N5.png
+DRIVER done local_clifford ghz N=5 in 104.8 s
+  N_shadows (local_clifford):  40%|████████▍            |  ETA: 0:00:07[K  N_shadows (local_clifford):  60%|████████████▋        |  ETA: 0:00:09[K  N_shadows (local_clifford):  80%|████████████████▊    |  ETA: 0:00:16[K  N_shadows (local_clifford): 100%|█████████████████████| Time: 0:10:21[K
+
+  [bitwise | local_clifford | GHZ, N=6] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=0.000, ⟨Y₁Y₂⟩=0.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.016 (0.016s) | HS=12.1792 | ⟨Z⟩=0.09±0.17
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N06_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.147 (0.147s) | HS=4.0181 | ⟨Z⟩=-0.12±0.06
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N06_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:01.178 (1.178s) | HS=1.2476 | ⟨Z⟩=-0.01±0.02
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N06_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:08.074 (8.074s) | HS=0.3904 | ⟨Z⟩=-0.01±0.01
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N06_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:01:07.722 (67.723s) | HS=0.1282 | ⟨Z⟩=-0.00±0.00
+    -> Saved: rho_comparison_local_clifford_bitwise_GHZ_N06_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_local_clifford_bitwise_GHZ_N6.png
+DRIVER done local_clifford ghz N=6 in 622.1 s
+  N_shadows (global_clifford):  40%|████████            |  ETA: 0:00:03[K  N_shadows (global_clifford):  60%|████████████        |  ETA: 0:00:13[K  N_shadows (global_clifford):  80%|████████████████    |  ETA: 0:00:47[K  N_shadows (global_clifford): 100%|████████████████████| Time: 0:17:30[K
+
+  [bitwise | global_clifford | W, N=2] $|\psi\rangle = \frac{1}{\sqrt{N}}\sum_{k=1}^{N}|1_k\rangle$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=1.000, ⟨Y₁Y₂⟩=1.000, ⟨Z₁Z₂⟩=-1.000
+    N_s=    100 | t_reconstruction=00:00:00.029 (0.030s) | HS=0.3518 | ⟨Z⟩=-0.05±0.18
+    -> Saved: rho_comparison_global_clifford_bitwise_W_N02_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.331 (0.331s) | HS=0.1420 | ⟨Z⟩=0.11±0.07
+    -> Saved: rho_comparison_global_clifford_bitwise_W_N02_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:03.898 (3.899s) | HS=0.0314 | ⟨Z⟩=0.00±0.02
+    -> Saved: rho_comparison_global_clifford_bitwise_W_N02_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:33.046 (33.047s) | HS=0.0198 | ⟨Z⟩=-0.01±0.01
+    -> Saved: rho_comparison_global_clifford_bitwise_W_N02_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:02:32.025 (152.025s) | HS=0.0063 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_global_clifford_bitwise_W_N02_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_global_clifford_bitwise_W_N2.png
+DRIVER done global_clifford w N=2 in 1051.0 s
+  N_shadows (global_clifford):  40%|████████            |  ETA: 0:00:01[K  N_shadows (global_clifford):  60%|████████████        |  ETA: 0:00:06[K  N_shadows (global_clifford):  80%|████████████████    |  ETA: 0:00:21[K  N_shadows (global_clifford): 100%|████████████████████| Time: 0:14:42[K
+
+  [bitwise | global_clifford | GHZ, N=2] $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle^{\otimes N} + |1\rangle^{\otimes N})$
+    Target: ⟨X₁⟩=0.000, ⟨Y₁⟩=0.000, ⟨Z₁⟩=0.000, Purity=1.0000
+            ⟨X₁X₂⟩=1.000, ⟨Y₁Y₂⟩=-1.000, ⟨Z₁Z₂⟩=1.000
+    N_s=    100 | t_reconstruction=00:00:00.012 (0.012s) | HS=0.2828 | ⟨Z⟩=0.25±0.23
+    -> Saved: rho_comparison_global_clifford_bitwise_GHZ_N02_Nshadows100.txt
+    N_s=   1000 | t_reconstruction=00:00:00.143 (0.144s) | HS=0.1492 | ⟨Z⟩=0.08±0.07
+    -> Saved: rho_comparison_global_clifford_bitwise_GHZ_N02_Nshadows1e+03.txt
+    N_s=  10000 | t_reconstruction=00:00:01.458 (1.459s) | HS=0.0444 | ⟨Z⟩=-0.04±0.02
+    -> Saved: rho_comparison_global_clifford_bitwise_GHZ_N02_Nshadows1e+04.txt
+    N_s= 100000 | t_reconstruction=00:00:14.856 (14.857s) | HS=0.0141 | ⟨Z⟩=0.00±0.01
+    -> Saved: rho_comparison_global_clifford_bitwise_GHZ_N02_Nshadows1e+05.txt
+    N_s=1000000 | t_reconstruction=00:02:34.593 (154.593s) | HS=0.0045 | ⟨Z⟩=0.00±0.00
+    -> Saved: rho_comparison_global_clifford_bitwise_GHZ_N02_Nshadows1e+06.txt
+    -> Figure: fig_classical_shadows_global_clifford_bitwise_GHZ_N2.png
+DRIVER done global_clifford ghz N=2 in 882.7 s
+    -> All Groups Comparison: fig_classical_shadows_all_groups_W_N2.png
+    -> All Groups Comparison: fig_classical_shadows_all_groups_GHZ_N2.png
+    -> Figure: fig_time_pauli_bitwise_vs_N.png
+    -> Figure: fig_time_vs_N_pauli_100shadows.png
+    -> Figure: fig_time_local_clifford_bitwise_vs_N.png
+    -> Figure: fig_time_vs_N_local_clifford_100shadows.png
+    -> Figure: fig_time_global_clifford_bitwise_vs_N.png
+    -> Figure: fig_time_vs_N_global_clifford_100shadows.png
+    -> Combined Timing: fig_timing_all_groups_comparison.png
+DRIVER ALL DONE

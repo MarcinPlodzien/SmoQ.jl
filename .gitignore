@@ -1,0 +1,8 @@
+# Editor / OS / Python leftovers
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.cov
+*.mem
