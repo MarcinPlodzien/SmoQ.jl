@@ -34,9 +34,12 @@ PHYSICAL INTERPRETATION:
 - For product states: Q_bell ≤ -N, Q_ent ≤ 0
   (AUDIT 2026-09-21: said "GHZ: Q_bell ≈ N", "Maximum Q_bell = N-1 for GHZ", "product: Q_bell ≤ 0";
    measured GHZ N=3,4,6: Q_bell = N-2, Q_ent = N-1; |+⟩^⊗4: Q_bell = -4, Q_ent = 0)
-- Q_bell > N-2 certifies genuine multipartite entanglement (non-2-separable)
-  (AUDIT 2026-09-21: NOTE - Q_bell ≤ N-2 for every state, so this threshold can never be exceeded;
-   see audit report AUDIT_07 for the author to restate the non-2-separability criterion)
+- Q_bell > N-4 (ℰ > 1/16, equivalently Q_ent > N-2) certifies genuine multipartite entanglement
+  (non-2-separability). Reason: up to the local rotations 𝓑 = |1…1⟩⟨0…0|, so for any block of
+  qubits |⟨𝓑_block⟩| = |ψ*₁…₁ ψ₀…₀| ≤ 1/2, i.e. ℰ_block ≤ 1/4; a state made of b unentangled
+  blocks has ℰ ≤ 4^-b, and mixtures cannot exceed their largest term. Every 2-separable state
+  therefore has ℰ ≤ 1/16. Checked: Bell⊗Bell (N=4) and GHZ₃⊗GHZ₃ (N=6) give Q_bell = N-4 exactly;
+  GHZ gives N-2.
 
 REFERENCES:
 -----------
